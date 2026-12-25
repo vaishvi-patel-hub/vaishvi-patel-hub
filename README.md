@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Vaishvi Patel 👋
 
-<!--
-**vaishvi-patel-hub/vaishvi-patel-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student | Aspiring Software Engineer | AI Enthusiast**
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Middlesex College with an interest in building practical, user-focused software and exploring how artificial intelligence can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🎓 Pursuing an associate degree in Computer Science at Middlesex College.
+- 🤖 Break Through Tech AI participant.
+- 💻 Building my programming skills in Java and Python.
+- 🚀 Preparing for a Spring 2027 internship and excited to contribute to collaborative software projects.
+
+## Technical interests
+
+| Programming | Computer Science | Areas of interest |
+| --- | --- | --- |
+| Java, Python | Object-oriented programming, problem-solving, data structures | Software engineering, AI, machine learning |
+
+## Currently learning
+
+- Using Git and GitHub for version control and collaboration.
+- Strengthening data structures, algorithms, and software development fundamentals.
+- Applying classroom concepts through hands-on projects.
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/vaishvi-patel-cs)
+
+Thanks for visiting my profile! I'm looking forward to learning, collaborating, and growing as a developer.
